@@ -1,5 +1,5 @@
 'use strict';
-// Course-aligned revision notes. **...** marks selected high-yield exam terms.
+// Course-aligned revision notes. **...** marks exam terms; [[...]] isolates English in Arabic mnemonics.
 const OPS_GROUPS = [
   {
     "id": "8",
@@ -47,7 +47,7 @@ const OP_CARDS = [
     "Maintain head–forelimb alignment: head too far ahead causes **elbow flexion**; feet too far ahead cause **neck deviation**.",
     "Protect the **dorsal commissure and perineum** with flat hands during delivery of head, shoulders and hips; guide progress through cervix. Stop if resistance or lack of progression indicates obstruction."
   ],
-  "tip": "احفظ: فحص → Epidural → Wash → Zinc oxide → Fetal fluids → Fixation → **Alternate traction** → Both limbs → **45° tilt** → Parallel then ventral → Contractions → Perineal protection.",
+  "tip": "تخيّل إنك بتولّد عجل: هتفحص، تجهّز، تثبّت، تعدّي الكتفين، تعدّي الحوض، وفي الآخر تحمي الأم.",
   "images": [
     {
       "src": "assets/ops-8-9-1.webp",
@@ -70,6 +70,40 @@ const OP_CARDS = [
   "notes": [
     "Artificial fetal-fluid examples in the course: paraffin oil and linseed preparations.",
     "The **shoulder and hip diameters** are reduced by allowing one side to enter first. Curving the fetus stretches dorsal muscles and relaxes ventral muscles."
+  ],
+  "memory": [
+    {
+      "cue": "قبل الشد",
+      "body": "الشد ينفع لو الجنين في وضع مناسب والمشكلة خمول الرحم [[uterine inertia]]، أو الحجم قريب من مقاس الحوض، أو فيه نقص بسيط في الاتساع، أو بعد تصحيح الوضع. الأول اتأكد من الحيوية والحجم واتساع الطريق ووضع الجنين [[PPP]]."
+    },
+    {
+      "cue": "جهّز الطريق",
+      "body": "افتكر أربع حاجات: تخدير خلفي [[posterior epidural]]، وغسيل الذيل والعجان بمية دافية وصابون ثم مطهّر، ودهان [[zinc oxide]] لتقليل التورم، وسائل جنيني صناعي دافي بالمضخة عند الحاجة؛ لو الكيس الأمنيوسي سليم مش لازم تزود سائل."
+    },
+    {
+      "cue": "ثبّت الجنين",
+      "body": "كل رجل بحبل أو جنزير لوحدها فوق مفصل [[fetlock]]، والقفل من سطح الرجل الراحي في الأمامية والأخمصي في الخلفية [[volar / plantar]]. الرأس في محورها؛ حبل الرأس [[head snare]] فوق قمة الرأس وتحت الودان ويتثبت في الفم حسب السكشن. خطاطيف العين القصيرة للجنين الميت فقط."
+    },
+    {
+      "cue": "عدّي الكتفين واحد واحد",
+      "body": "المساعدين يشدوا بتوجيهك. في الولادة الأمامية كتف يدخل قبل التاني عشان العرض يقل. تبدأ بالرجل الأقرب للأرض، تثبتها لما الحركة تقف، وتشد التانية؛ تكمل بالتبادل [[alternate traction]] لحد خروج الكتفين، وبعدها الرجلين مع بعض."
+    },
+    {
+      "cue": "عدّي الحوض بالميل",
+      "body": "افتكر [[45°]] لميل الحوض؛ أحد النتوءين [[trochanter]] يدخل قبل التاني. ممكن تحتاج تلف الجزء الخارج لحد [[90°]]. في الولادة الخلفية برضه تحافظ على الميل وتبدأ بالرجل الأقرب للأرض."
+    },
+    {
+      "cue": "غيّر الاتجاه مع الخروج",
+      "body": "الشد في الأول موازي لظهر الأم؛ وبعد خروج الرأس والكتفين في الأمامي، أو الحوض في الخلفي، يبقى تدريجيًا لتحت. وتشد مع انقباضات الأم، مش ضدها."
+    },
+    {
+      "cue": "احمِ الرأس والأم",
+      "body": "لو الرأس سبقت الرجلين يحصل [[elbow flexion]]، ولو الرجلين سبقوا الرأس يحصل [[neck deviation]]. ابسط إيدك على العجان والحافة العليا للفرج عشان ما يحصلش تمزق. ولو الشد مش بيحقق تقدم، توقف وتقيّم العائق."
+    },
+    {
+      "cue": "ليه الطريقة دي؟",
+      "body": "دخول كتف أو جانب من الحوض قبل التاني يقلل قطر الجزء اللي بيعدّي. تقويس الجسم يشد العضلات الظهرية ويرخي البطنية. السوائل المذكورة في السكشن تشمل البرافين ومستحضرات بذور الكتان."
+    }
   ]
 },
 {
@@ -88,7 +122,7 @@ const OP_CARDS = [
     "Repel the fetus into the uterus to create room; withdraw or reposition a slipped repeller immediately to prevent **uterine perforation**.",
     "Correct the abnormal PPP before traction."
   ],
-  "tip": "Anterior = **shoulder/chest**، Posterior = **perineum/ischial arch**. الهدف مساحة للحركة مش سحب الجنين.",
+  "tip": "المكان ضيّق؟ رجّع الجنين لجوا الأول. اتجاه الرجوع واحد، لكن مكان إيدك يختلف في الأمامي والخلفي.",
   "images": [
     {
       "src": "assets/station-085.webp",
@@ -99,7 +133,25 @@ const OP_CARDS = [
       "caption": "Crutch repeller — S8 p.4"
     }
   ],
-  "source": "Section 8 • p.12"
+  "source": "Section 8 • p.12",
+  "memory": [
+    {
+      "cue": "ليه؟",
+      "body": "بنرجّع الجنين من الحوض الضيق للرحم الأوسع عشان نعرف نصلح وضع الظهر أو الأطراف."
+    },
+    {
+      "cue": "وقّف وجهّز",
+      "body": "الأم واقفة أفضل، أو نايمة على جنب ورجليها مفرودة؛ النوم على الصدر يصعّب الرجوع. زوّد التزييت، واستخدم إيدك أو [[crutch repeller]] وإيدك بتحمي طرفه."
+    },
+    {
+      "cue": "مكان الدفع",
+      "body": "لو الجنين أمامي: بين الكتف والصدر أو على الصدر تحت الرقبة. لو خلفي: على عجان الجنين فوق القوس الإسكي [[ischial arch]]."
+    },
+    {
+      "cue": "رجّع وصحّح",
+      "body": "رجّعه للرحم عشان تكسب مساحة. لو الأداة زلقت، تتسحب أو تتعدل فورًا عشان ما تثقبش الرحم. بعدها صحّح الوضع وبعدين الشد."
+    }
+  ]
 },
 {
   "id": "rotation",
@@ -119,7 +171,7 @@ const OP_CARDS = [
     "**Posterior presentation:** similar rotation, with the hand/arm beneath the fetal buttocks.",
     "Confirm the normal dorso-sacral position before traction."
   ],
-  "tip": "Rotation = **Position**، محور longitudinal. Iliac: lubrication + caudal traction + hand rotation. Pubic: **repulsion, cross-traction, pelvic fulcrum**.",
+  "tip": "الجنين ضهره مش لفوق؛ تخيّل إنك بتلفه حوالين نفسه، من غير ما تغيّر الطرف اللي داخل الحوض.",
   "images": [
     {
       "src": "assets/station-086.webp",
@@ -134,7 +186,29 @@ const OP_CARDS = [
       "caption": "Torsion fork — S8 p.4"
     }
   ],
-  "source": "Section 8 • p.13"
+  "source": "Section 8 • p.13",
+  "memory": [
+    {
+      "cue": "الفكرة",
+      "body": "الدوران [[rotation]] حوالين المحور الطولي، والهدف إن ضهر الجنين يرجع ناحية عجز الأم [[dorso-sacral]]."
+    },
+    {
+      "cue": "لو الضهر ناحية الجنب",
+      "body": "في [[dorso-iliac]]: تزييت، وترجيع لو محتاج. شد لورا ولتحت على الأطراف مع لف الجنين بإيدك ناحية الظهر. الأداة لو احتجتها هي [[torsion fork]] أو [[torsion hook]]."
+    },
+    {
+      "cue": "لو الضهر ناحية العانة",
+      "body": "في [[dorso-pubic]]: رجّع جسم الجنين وسيب الأطراف جوه الحوض. ثبّت الجنازير عند [[fetlock]]، وخلي اتنين مساعدين يعملوا شد متقاطع [[cross-traction]]."
+    },
+    {
+      "cue": "تخيّل تقاطع الرجلين",
+      "body": "رجل تطلع لفوق ثم على الجنب ثم لتحت، والتانية تعدّي تحتها بالميل. إيدك تحت الكاهل أو الجسم، ترفعه لحافة الحوض وتستخدم الحوض كنقطة ارتكاز."
+    },
+    {
+      "cue": "لو الجنين خلفي",
+      "body": "نفس فكرة الدوران، لكن تسند المقعدة بدل الكاهل. في الآخر تتأكد إن الضهر لفوق قبل الشد."
+    }
+  ]
 },
 {
   "id": "version",
@@ -150,7 +224,7 @@ const OP_CARDS = [
     "Prefer posterior longitudinal presentation when feasible to avoid complication by **head and neck deviation**.",
     "Confirm normal position and posture before assisted extraction."
   ],
-  "tip": "Version = تغيير **Presentation**. Repulsion of one end + traction of the other. Posterior preferred لو ينفع.",
+  "tip": "لو الجنين بالعرض، مش المطلوب تلفّه حوالين نفسه؛ المطلوب تغيّر الطرف اللي هيطلع الأول.",
   "images": [
     {
       "src": "assets/station-040.webp",
@@ -165,7 +239,21 @@ const OP_CARDS = [
       "caption": "Longitudinal presentation — S7 p.2"
     }
   ],
-  "source": "Section 8 • p.14; Section 7 • pp.2–3"
+  "source": "Section 8 • p.14; Section 7 • pp.2–3",
+  "memory": [
+    {
+      "cue": "الفرق عن الدوران",
+      "body": "الدوران [[rotation]] يصلح وضع الضهر؛ أما [[version]] فيصلح اتجاه دخول الجنين بتدويره حوالين المحور العرضي. ينفع في الوضع العرضي أو الرأسي، خصوصًا في الفرس."
+    },
+    {
+      "cue": "قوتين عكس بعض",
+      "body": "وفّر مساحة وتزييت. زق طرف لجوا [[repulsion]]، ووجّه الطرف التاني ناحية الحوض بالشد [[traction]]؛ قوتين متضادتين لحد ما الوضع يبقى طولي."
+    },
+    {
+      "cue": "اختار الخلفي لو مناسب",
+      "body": "يفضّل الخلفي لو قابل للتصحيح؛ عشان الرأس والرقبة ما يعملوش انحراف يعطّل التصحيح. راجع الوضع والأطراف قبل السحب."
+    }
+  ]
 },
 {
   "id": "knee",
@@ -182,7 +270,7 @@ const OP_CARDS = [
     "Cup the hoof, then make a **semicircular movement** to bring it over the pelvic brim.",
     "Extend the forelimb; confirm head and limb alignment before traction."
   ],
-  "tip": "**Under chin → two antagonistic forces → claws in hand → fetlock flexion → semicircle**. احمي الرحم باليد.",
+  "tip": "تخيّل الرجل عايزة تلف في مساحة ضيقة: قصّرها بثنيها، احضن الظلف بإيدك، ولفها نص دايرة.",
   "images": [
     {
       "src": "assets/station-060.webp",
@@ -193,7 +281,25 @@ const OP_CARDS = [
       "caption": "Sequence of correction of forelimb flexion — S8 p.15"
     }
   ],
-  "source": "Section 8 • pp.14–15"
+  "source": "Section 8 • pp.14–15",
+  "memory": [
+    {
+      "cue": "ثبّت الرأس",
+      "body": "عقدة الحبل تحت الدقن مش على الفك السفلي عشان ما تكسرهوش. اعمل قوتين عكس بعض: رجّع الجسم لجوا ووجّه الرأس لقدام."
+    },
+    {
+      "cue": "احمِ جدار الرحم",
+      "body": "امسك الظلف وخلي ضهر إيدك ناحية جدار الرحم؛ إيدك اليمين للرجل الشمال والعكس."
+    },
+    {
+      "cue": "قصّر الرجل",
+      "body": "اثنيها عند مفصل [[fetlock]] وامسكها وهي قصيرة عشان تعدّي من المساحة الضيقة."
+    },
+    {
+      "cue": "نص دايرة ثم فرد",
+      "body": "غطّي الظلف بكفك، لف الرجل نص دايرة [[semicircular movement]] فوق حافة الحوض، افردها وراجع الرأس والرجل قبل الشد."
+    }
+  ]
 },
 {
   "id": "elbow",
@@ -208,7 +314,7 @@ const OP_CARDS = [
     "Place the hand beneath the olecranon, elevate it and extend the limb as traction is applied.",
     "Recheck the normal relationship between nose and forelimbs."
   ],
-  "tip": "**Nose at fetlock + olecranon wedged**. علاجها upward traction مع رفع الكوع.",
+  "tip": "دي مش رجل محتجزة كلها؛ الكوع واقف محشور على حافة الحوض، فلازم ترفعه الأول.",
   "images": [
     {
       "src": "assets/station-051.webp",
@@ -219,7 +325,21 @@ const OP_CARDS = [
       "caption": "Forelimb flexion correction sequence — S8 p.15"
     }
   ],
-  "source": "Section 8 • p.15"
+  "source": "Section 8 • p.15",
+  "memory": [
+    {
+      "cue": "اعرفها",
+      "body": "أنف الجنين عند [[fetlock]] أو تحته بدل ما يبقى في نص عظمة المشط، والنتوء [[olecranon]] محشور في حافة الحوض."
+    },
+    {
+      "cue": "ارفع الكوع",
+      "body": "شد الرجل بشكل مائل لفوق عشان النتوء يعدّي؛ اسنده من تحت بإيدك وارفعه مع الشد لحد ما الرجل تتفرد."
+    },
+    {
+      "cue": "تأكد",
+      "body": "راجع مكان الرأس بالنسبة للرجلين: الأنف يرجع للمستوى الطبيعي في نص المشط."
+    }
+  ]
 },
 {
   "id": "shoulder",
@@ -235,7 +355,7 @@ const OP_CARDS = [
     "Correct knee flexion: shorten at fetlock, cup hoof, extend using a semicircular movement.",
     "Confirm restored extension before traction."
   ],
-  "tip": "**Shoulder → knee → extension**. أول نقطة مميزة radius & ulna.",
+  "tip": "الكتف راجع كله لورا؛ مش هتفرد الرجل مرة واحدة. حوّل المشكلة لثني الركبة الأول.",
   "images": [
     {
       "src": "assets/station-050.webp",
@@ -250,7 +370,21 @@ const OP_CARDS = [
       "caption": "Forelimb correction sequence — S8 p.15"
     }
   ],
-  "source": "Section 8 • p.15"
+  "source": "Section 8 • p.15",
+  "memory": [
+    {
+      "cue": "اعرفها",
+      "body": "الرجل الأمامية محتجزة من الكتف. لو الاتنين محتجزين اسمها [[butt presentation]]."
+    },
+    {
+      "cue": "طلّع الساعد",
+      "body": "رجّع الجنين وزوّد التزييت، امسك عظمتي الساعد [[radius and ulna]]، ووجّه الرجل لقدام بحرص لحد ما ثني الكتف يتحول لثني الركبة."
+    },
+    {
+      "cue": "كمّل زي الركبة",
+      "body": "قصّر الرجل عند [[fetlock]]، احمِ الظلف بكفك، لفها نص دايرة وافردها. اتأكد إنها في الوضع الطبيعي قبل الشد."
+    }
+  ]
 },
 {
   "id": "hip",
@@ -266,7 +400,7 @@ const OP_CARDS = [
     "Protect the hoof from contacting the uterine wall, shorten the limb and extend it.",
     "Repeat for the other limb if needed and check normal PPP before traction."
   ],
-  "tip": "**Hip → hock → extension**. Breech = bilateral HIP flexion.",
+  "tip": "نفس مبدأ الكتف لكن في الرجل الخلفية: الورك يتحوّل للعرقوب، ثم الرجل تتفرد.",
   "images": [
     {
       "src": "assets/station-053.webp",
@@ -281,7 +415,21 @@ const OP_CARDS = [
       "caption": "Hindlimb correction sequence — S8 p.16"
     }
   ],
-  "source": "Section 8 • p.16"
+  "source": "Section 8 • p.16",
+  "memory": [
+    {
+      "cue": "اعرفها",
+      "body": "لو الوركين الاتنين مثنيين في الولادة الخلفية يبقى [[breech presentation]]."
+    },
+    {
+      "cue": "حوّل المفصل",
+      "body": "رجّع الجنين لجوا عشان مساحة، ووجّه الرجل الخلفية للحوض لحد ما ثني الورك [[hip flexion]] يتحول لثني العرقوب [[hock flexion]]."
+    },
+    {
+      "cue": "كمّل زي الركبة",
+      "body": "طبّق نفس قواعد ثني الركبة: قصّر الرجل، احضن الظلف عشان تحمي الرحم، عدّيه وافرد. كرر للتانية لو محتاج وراجع وضع الجنين قبل الشد."
+    }
+  ]
 },
 {
   "id": "hock",
@@ -297,7 +445,7 @@ const OP_CARDS = [
     "Cup the hoof with the hand protecting the uterus; guide it over the pelvic brim.",
     "Extend the hindlimb in the birth canal and recheck normal posture."
   ],
-  "tip": "**Same principle as knee flexion** بس في hindlimb.",
+  "tip": "العرقوب في الرجل الخلفية زي الركبة في الرجل الأمامية: مساحة، تقصير، حماية الظلف، فرد.",
   "images": [
     {
       "src": "assets/station-061.webp",
@@ -308,7 +456,21 @@ const OP_CARDS = [
       "caption": "Hindlimb flexion correction sequence — S8 p.16"
     }
   ],
-  "source": "Section 8 • p.16"
+  "source": "Section 8 • p.16",
+  "memory": [
+    {
+      "cue": "وفّر مكان",
+      "body": "رجّع الجنين لجوا وزوّد التزييت عشان تقدر تحرّك المفاصل."
+    },
+    {
+      "cue": "قصّر الرجل",
+      "body": "اثنيها أكتر عند العرقوب [[hock]] ومفصل [[fetlock]]، وامسك الظلف."
+    },
+    {
+      "cue": "عدّي وافرد",
+      "body": "احضن الظلف بإيدك عشان ما يلمسش الرحم، عدّيه فوق حافة الحوض، افرد الرجل في قناة الولادة وراجع الوضع."
+    }
+  ]
 },
 {
   "id": "dorsal-head",
@@ -321,14 +483,24 @@ const OP_CARDS = [
     "The head usually comes **downward**; guide it into the normal extended posture.",
     "Confirm normal head/limb alignment before extraction."
   ],
-  "tip": "أسهل نوع غالباً: **Repulsion → head downward**.",
+  "tip": "الرأس طالعة لفوق؛ لما الجسم يرجع لجوا ويتوفر مكان، الرأس غالبًا بتنزل لوحدها.",
   "images": [
     {
       "src": "assets/station-048.webp",
       "caption": "Dorsal deviation of head and neck — S7 p.6"
     }
   ],
-  "source": "Section 8 • p.17"
+  "source": "Section 8 • p.17",
+  "memory": [
+    {
+      "cue": "وفّر مساحة",
+      "body": "اعمل ترجيع للجنين [[repulsion]] بدل ما تشد وهو منحرف."
+    },
+    {
+      "cue": "رجّع الرأس",
+      "body": "وجّه الرأس ناحية تحت وفي محور قناة الولادة، ثم افرد الرأس والرقبة وراجع الأطراف قبل السحب."
+    }
+  ]
 },
 {
   "id": "lateral-head",
@@ -343,7 +515,7 @@ const OP_CARDS = [
     "Apply **two antagonistic forces**: repel fetal body cranially while guiding the head toward the pelvic inlet.",
     "Restore normal head and neck extension and check the forelimbs before traction."
   ],
-  "tip": "**Upper flank + under chin + two antagonistic forces**. الجسم لجوا والرأس لقدام.",
+  "tip": "الرأس راحت على جنب؛ الجسم يرجع لجوا والرأس تيجي لقدام بقوتين عكس بعض.",
   "images": [
     {
       "src": "assets/station-049.webp",
@@ -354,7 +526,25 @@ const OP_CARDS = [
       "caption": "Steps of lateral head deviation correction — S8 p.17"
     }
   ],
-  "source": "Section 8 • p.17"
+  "source": "Section 8 • p.17",
+  "memory": [
+    {
+      "cue": "ظبّط المكان",
+      "body": "لو الأم نايمة، خليها على جنب والخلف أعلى من الأمام؛ رأس الجنين تكون في الجنب الأعلى فوق جسمه."
+    },
+    {
+      "cue": "ثبّت الرأس",
+      "body": "تزييت ثم تثبيت آمن للرأس؛ حلقة الحبل تحت الدقن، مش مباشرة على الفك."
+    },
+    {
+      "cue": "قوتين عكس بعض",
+      "body": "ادفع الجسم لجوا عشان تكسب مكان، وفي نفس الوقت وجّه الرأس ناحية مدخل الحوض. دي [[two antagonistic forces]]."
+    },
+    {
+      "cue": "تأكد من الفرد",
+      "body": "افرد الرأس والرقبة وراجع الرجلين الأماميتين قبل الشد."
+    }
+  ]
 },
 {
   "id": "ventral-head",
@@ -372,7 +562,7 @@ const OP_CARDS = [
     "Re-extend the forelimb and deliver after the posture is corrected.",
     "In a cast cow (course alternative): epidural before casting, adequate fluid, **repel both forelimbs**, and dorsal recumbency facilitates head extension."
   ],
-  "tip": "Vertex = **thumb repulsion**. Poll/Nape: standing → one leg; cast → both legs. الرأس lateral ثم upward & forward.",
+  "tip": "افتكر درجات الانحراف لتحت: جبهة، قمة الرأس، قفا الرأس. وفي الشديد افتكر رجل واحدة لو الأم واقفة، والرجلين لو نايمة على ضهرها.",
   "images": [
     {
       "src": "assets/station-045.webp",
@@ -398,6 +588,28 @@ const OP_CARDS = [
   "source": "Section 8 • p.18",
   "notes": [
     "Downward head deviation is described in all species except swine in the course."
+  ],
+  "memory": [
+    {
+      "cue": "درجات الانحراف",
+      "body": "[[Vertex]] بسيط: الأنف محشور والجبهة داخلة الحوض. [[Poll]] متوسط و[[Nape / head-breast]] شديد: الرأس والرقبة والودان والجبهة بين الرجلين."
+    },
+    {
+      "cue": "البسيط",
+      "body": "تخدير خلفي وسائل جنيني صناعي؛ رجّع الرأس بالإبهام بهدوء، افردها في المحور الطبيعي ثم الشد."
+    },
+    {
+      "cue": "المتوسط والشديد، والأم واقفة",
+      "body": "تخدير وسوائل؛ رجّع رجل أمامية واحدة لجوا. حرّك الرأس ناحية الجنب، ثم ارفعها لفوق وقدام فوق حافة الحوض؛ بعد كده افرد الرجل والجنين يطلع بعد التصحيح."
+    },
+    {
+      "cue": "لو الأم بتتكتّف وتنام",
+      "body": "التخدير قبل التكتيف، وسوائل كفاية، وترجيع الرجلين الأماميتين. الوضع على الضهر [[dorsal recumbency]] بيسهّل فرد الرأس حسب السكشن."
+    },
+    {
+      "cue": "ملحوظة",
+      "body": "الانحراف لتحت موجود في الأنواع المختلفة ما عدا الخنزير حسب المنهج."
+    }
   ]
 },
 {
@@ -419,7 +631,7 @@ const OP_CARDS = [
     "Avoid knotting, stopping or excessive friction of the wire inside the fetotome tubes.",
     "Protect the maternal birthway during sectioning and extraction."
   ],
-  "tip": "**3 buckets + uterine pump + embryotome set + wash + zinc oxide + epidural**. Partial standing/lying؛ Total lying.",
+  "tip": "افتكرها كشنطة تجهيز: الأول تتأكد إنها الحالة المناسبة، ثم ٣ جرادل، أدوات، نظافة، تخدير، وحماية للرحم.",
   "images": [
     {
       "src": "assets/station-076.webp",
@@ -442,6 +654,36 @@ const OP_CARDS = [
   "notes": [
     "Indications for **total fetotomy** in the course: narrow pelvis (adequate access for the operation), absolutely large dead fetus and fetal monsters/anomalies.",
     "In dead fetal hydrocephalus: **cephalotomy by a longitudinal cut** is described."
+  ],
+  "memory": [
+    {
+      "cue": "اختيار الحالة",
+      "body": "الجنين لازم يكون ميت. ينفع لو كبير، أو وضعه مستحيل يتعدل، أو في طريق ضيق لسه يسمح بالأداة، أو درجة أولى من قصور اتساع العنق، أو انتفاخ غازي [[emphysema]]، أو تجمع سوائل في الرأس [[hydrocephalus]] أو الجسم [[anasarca]]، أو تشوه يمنع خروجه."
+    },
+    {
+      "cue": "إمتى ماينفعش؟",
+      "body": "جنين حي، حوض ضيق جدًا، درجة تانية أو تالتة من قصور الاتساع، تمزق في طريق الولادة خصوصًا الأرضية، نزيف شديد أو تسمم/عدوى شديدة أو حالة الأم سيئة جدًا."
+    },
+    {
+      "cue": "جزئي ولا كامل؟",
+      "body": "الجزئي [[partial]] جزء واحد أو أجزاء قليلة والأم واقفة أو نايمة. الكلي [[total]] الأم نايمة؛ جنين كبير جدًا أو مشوّه أو حوض ضيق مع مساحة كفاية للأداة. في الاستسقاء الدماغي للجنين الميت [[hydrocephalus]] يُذكر [[cephalotomy]] بالقطع الطولي."
+    },
+    {
+      "cue": "التلات جرادل والمضخة",
+      "body": "جردل مية دافية، جردل مطهّر خفيف، وجردل سائل جنيني تعويضي، ومعاهم مضخة رحم معقمة."
+    },
+    {
+      "cue": "جهّز شنطة الأدوات",
+      "body": "أداة [[embryotome]]، السلك، مقبضين، عصاية تمرير السلك [[threader]]، خطاف [[Krey–Schoettler]]، الفرشة، موجّه السلك [[Sand’s saw director]]، وجنازير أو حبال التثبيت."
+    },
+    {
+      "cue": "النظافة والتخدير",
+      "body": "غسيل الفرج بمية وصابون ثم مطهّر؛ دهان [[zinc oxide]] للفرج والعجان وإيد الطبيب عشان التزييت وحماية الإيد من الخدوش. تخدير خلفي وتزييت كفاية."
+    },
+    {
+      "cue": "أثناء العملية",
+      "body": "ما تخليش السلك يتعقد أو يحك بقوة جوه الأنبوب، واحمِ طريق الولادة وإيدك من الأداة وحواف العضم أثناء إخراج أجزاء الجنين."
+    }
   ]
 },
 {
@@ -463,7 +705,7 @@ const OP_CARDS = [
     "The cut is complete when the wire passes directly between the two openings at the head of the embryotome.",
     "Remove the sectioned part under hand/arm protection to avoid injury from **sharp bone edges**."
   ],
-  "tip": "**Both tubes → two handles → chain/hook → loop → movable plate → protect → section → remove.**",
+  "tip": "افتكر شكل الحلقة: السلك داخل الأنبوبين، يلف حوالين الجزء، والجسم متثبت في الأداة. دي علامة القطع العرضي.",
   "images": [
     {
       "src": "assets/station-088.webp",
@@ -474,7 +716,29 @@ const OP_CARDS = [
       "caption": "Embryotome positioning in the birth canal — S9 p.6"
     }
   ],
-  "source": "Section 9 • pp.4–6"
+  "source": "Section 9 • pp.4–6",
+  "memory": [
+    {
+      "cue": "إمتى يتستخدم؟",
+      "body": "القطع عمودي على محور الأداة [[transverse cut]]. للرقبة وهي مفرودة، أو الرجلين الأمامية والخلفية وهي مفرودة، أو الجذع."
+    },
+    {
+      "cue": "جهّز الحلقة",
+      "body": "السلك يعدّي من الأنبوبين، ومقبض على كل طرف، فتتكوّن حلقة عند رأس الأداة. زيّت الجزء وثبّته بجنزير أو [[Krey–Schoettler hook]]."
+    },
+    {
+      "cue": "ركّب وثبّت",
+      "body": "مرّر جنزير التثبيت خلال حلقة السلك، وحوّط الجزء بالحلقة. دخّل الأداة لمكان القطع تحت حماية الإيد، وثبّت الجنزير في اللوح المتحرك [[movable plate]]."
+    },
+    {
+      "cue": "راقب الأداة",
+      "body": "كل سلك في الإيد المناسبة، إيد تثبّت الطرف الخارجي والتانية توجّه الرأس؛ الأصابع بعيدة عن فتحتي السلك. المساعد ينفّذ القطع المتحكّم فيه مع حماية أنسجة الأم."
+    },
+    {
+      "cue": "اعرف إن القطع خلص",
+      "body": "السلك بقى معدّي مباشرة بين فتحتي رأس الأداة. الجزء المتفصل يطلع تحت حماية الإيد والذراع من حواف العضم الحادة."
+    }
+  ]
 },
 {
   "id": "oblique",
@@ -491,7 +755,7 @@ const OP_CARDS = [
     "Secure the fixation chain to the movable plate and ensure correct wire position.",
     "Perform controlled sectioning under tissue protection; verify completion and remove the part carefully."
   ],
-  "tip": "نفس transverse لكن الفرق: **fetotome head further anteriorly**. Axilla أو hip.",
+  "tip": "نفس القطع العرضي في التجهيز، لكن رأس الأداة تتقدم أكتر عشان خط القطع يبقى مائل.",
   "images": [
     {
       "src": "assets/station-089.webp",
@@ -502,7 +766,25 @@ const OP_CARDS = [
       "caption": "Fetotome position during sectioning — S9 p.6"
     }
   ],
-  "source": "Section 9 • pp.4–6"
+  "source": "Section 9 • pp.4–6",
+  "memory": [
+    {
+      "cue": "مكان القطع",
+      "body": "[[Oblique cut]] زاويته مائلة؛ في الرجل الأمامية عند الإبط [[axilla]]، وفي الخلفية عند الورك [[hip joint]]."
+    },
+    {
+      "cue": "نفس تجهيز العرضي",
+      "body": "السلك من الأنبوبين والمقبضين لعمل حلقة. زيّت وثبّت الجزء بجنزير أو خطاف، وحوّطه بالحلقة، ودخّل الأداة بإيدك بتحمي الأنسجة."
+    },
+    {
+      "cue": "الفرق اللي تحفظه",
+      "body": "رأس الأداة تتقدم ناحية الأمام للقدر المطلوب عشان تظبط الميل. الجنزير يتثبت في اللوح المتحرك، وتتأكد من مكان السلك."
+    },
+    {
+      "cue": "نفس النهاية",
+      "body": "يتم القطع مع الحماية، تتأكد إنه اكتمل، وتخرج الجزء المتفصل بحرص."
+    }
+  ]
 },
 {
   "id": "longitudinal",
@@ -522,7 +804,7 @@ const OP_CARDS = [
     "Separate fixation of the individual part is not necessary for this longitudinal cut, as described in the course.",
     "Perform the controlled section, verify completion when the wire passes between the head openings and remove the part under hand protection."
   ],
-  "tip": "**One tube → Sand’s director → whole length → detach → threader → second tube → handles.** ده اللي بيميزه عن transverse.",
+  "tip": "العرضي يدخل الأنبوبين من الأول؛ الطولي يدخل أنبوب واحد، يلف السلك بطوله بالموجّه، ثم يرجع للأنبوب التاني.",
   "images": [
     {
       "src": "assets/station-090.webp",
@@ -537,7 +819,29 @@ const OP_CARDS = [
       "caption": "Pelvic section — S9 p.6"
     }
   ],
-  "source": "Section 9 • pp.4–6"
+  "source": "Section 9 • pp.4–6",
+  "memory": [
+    {
+      "cue": "مكان القطع",
+      "body": "[[Longitudinal cut]] موازي لمحور الأداة. للرقبة المنحرفة لجنب، والرجل المثنية، وتقسيم الحوض، ولرأس الجنين الميت المصاب بالاستسقاء الدماغي حسب المنهج."
+    },
+    {
+      "cue": "الأنبوب الأول",
+      "body": "السلك في أنبوب واحد، وطرفه مربوط بموجّه [[Sand’s saw director]]. الموجّه يعدّي حوالين الجزء داخل الرحم؛ ثبّت الجنين نفسه بجنزير أو خطاف لو محتاج."
+    },
+    {
+      "cue": "لف بالطول",
+      "body": "اسحب السلك بالموجّه لحد ما يحوّط كامل طول الجزء ويطلع طرفه خارج الأم."
+    },
+    {
+      "cue": "الأنبوب التاني",
+      "body": "افصل السلك عن الموجّه واربطه بعصاية التمرير [[threader]]، مرّره في الأنبوب التاني وركّب المقبضين."
+    },
+    {
+      "cue": "الفرق في التثبيت والنهاية",
+      "body": "دخّل الأداة تحت حماية الإيد لمكان القطع. مش لازم تثبيت مستقل للجزء المقطوع نفسه في النوع ده حسب السكشن. تتأكد من اكتمال القطع عند وصول السلك بين فتحتي الرأس ثم إخراج الجزء تحت حماية الإيد."
+    }
+  ]
 },
 {
   "id": "german-anterior",
@@ -554,14 +858,32 @@ const OP_CARDS = [
     "Make a transverse cut through the **lumbar region**.",
     "Divide hindquarters by longitudinal pelvic bisection."
   ],
-  "tip": "**Knees → Head & neck → Shoulder/spine → Breast → Evisceration → Lumbar → Pelvic bisection**. 7 cuts حسب رسم السكشن؛ evisceration مش قطع مستقل.",
+  "tip": "الألماني الأمامي ماشي من قدّام لورا: ركبتين، رقبة، كتف وضهر، صدر، أحشاء، قطنية، حوض.",
   "images": [
     {
       "src": "assets/station-091.webp",
       "caption": "German anterior scheme — S9 p.8"
     }
   ],
-  "source": "Section 9 • p.8"
+  "source": "Section 9 • p.8",
+  "memory": [
+    {
+      "cue": "ابدأ من قدّام",
+      "body": "قطع عرضي عند مفصلي الركبة الأمامية [[knees]] ثم الرأس والرقبة؛ لو الرقبة مفرودة يبقى عرضي، ولو منحرفة لجنب يبقى طولي."
+    },
+    {
+      "cue": "الكتف والصدر",
+      "body": "قطع عرضي خلف الكتفين يتحول لطولي على منتصف العمود الفقري، ثم تكمل القطع العرضي في الصدر."
+    },
+    {
+      "cue": "الأحشاء والقطنية",
+      "body": "تشيل الأحشاء [[evisceration]] بتشريح غير حاد، ثم قطع عرضي في المنطقة القطنية [[lumbar region]]."
+    },
+    {
+      "cue": "آخر حاجة الحوض",
+      "body": "تقسم الحوض نصين بقطع طولي [[pelvic bisection]]. احفظ عدد القطوع في الرسم: ٧؛ إزالة الأحشاء مش قطع مستقل."
+    }
+  ]
 },
 {
   "id": "danish-anterior",
@@ -574,14 +896,28 @@ const OP_CARDS = [
     "Second: **transverse cut through the chest**.",
     "Remove viscera as required; finish the same as German anterior (transverse lumbar cut and longitudinal pelvic bisection)."
   ],
-  "tip": "**Axilla → Chest → Lumbar → Pelvis**. مفيش knee cuts. 4 cuts.",
+  "tip": "الدنماركي الأمامي مختصر عن الألماني: يبدأ بالإبط، مش الركبتين، وينتهي بنفس النهاية.",
   "images": [
     {
       "src": "assets/station-092.webp",
       "caption": "Danish anterior scheme — S9 p.8"
     }
   ],
-  "source": "Section 9 • p.8"
+  "source": "Section 9 • p.8",
+  "memory": [
+    {
+      "cue": "الإبط والصدر",
+      "body": "أول قطع مائل عند [[axilla]] من غير قطوع الركبة. التاني عرضي في الصدر."
+    },
+    {
+      "cue": "كمّل زي الألماني",
+      "body": "بعد إزالة الأحشاء حسب الحاجة، تكمل بالقطع العرضي القطني ثم تقسيم الحوض طوليًا."
+    },
+    {
+      "cue": "الرقم",
+      "body": "٤ قطوع حسب الرسم. قارنها بالألماني الأمامي: ٧."
+    }
+  ]
 },
 {
   "id": "german-posterior",
@@ -597,14 +933,32 @@ const OP_CARDS = [
     "Make a transverse cut through the **lumbar region**.",
     "Complete with an oblique cut at the **axilla**."
   ],
-  "tip": "**Hocks → Pelvis → Complete transverse → Evisceration → Lumbar → Axilla**. German = 7 anterior / 6 posterior.",
+  "tip": "الألماني الخلفي عكس اتجاه البداية: عرقوبين، حوض، أحشاء، قطنية، إبط.",
   "images": [
     {
       "src": "assets/station-093.webp",
       "caption": "German posterior scheme — S9 p.9"
     }
   ],
-  "source": "Section 9 • p.9"
+  "source": "Section 9 • p.9",
+  "memory": [
+    {
+      "cue": "ابدأ بالرجلين الخلفية",
+      "body": "قطع عرضي عند مفصلي العرقوب [[hocks]]."
+    },
+    {
+      "cue": "الحوض",
+      "body": "قطع عرضي قدام الحوض، تحوّله لطولي في منتصف الحوض، ثم تكمل القطع العرضي."
+    },
+    {
+      "cue": "الأحشاء والقطنية",
+      "body": "إزالة الأحشاء [[evisceration]] ثم قطع عرضي في المنطقة القطنية."
+    },
+    {
+      "cue": "آخر حاجة الإبط",
+      "body": "قطع مائل عند [[axilla]]. احفظ العدد: ٦ في الخلفي مقابل ٧ في الأمامي."
+    }
+  ]
 },
 {
   "id": "danish-posterior",
@@ -617,14 +971,28 @@ const OP_CARDS = [
     "Second: transverse cut through the **lumbar region**.",
     "Complete the embryotomy in the same manner as the German posterior technique, as stated in the course."
   ],
-  "tip": "**Oblique before pelvis → lumbar → finish as German**. مفيش hock cuts؛ Danish = 4/4.",
+  "tip": "الدنماركي الخلفي يبدأ قدام الحوض، مش العرقوب، ثم المنطقة القطنية.",
   "images": [
     {
       "src": "assets/station-094.webp",
       "caption": "Danish posterior scheme — S9 p.9"
     }
   ],
-  "source": "Section 9 • p.9"
+  "source": "Section 9 • p.9",
+  "memory": [
+    {
+      "cue": "البداية",
+      "body": "قطع مائل قدام الحوض من غير قطوع العرقوب الاتنين."
+    },
+    {
+      "cue": "القطنية",
+      "body": "قطع عرضي في [[lumbar region]]."
+    },
+    {
+      "cue": "كمّل",
+      "body": "باقي الطريقة زي الألماني الخلفي حسب السكشن. العدد ٤ في الخلفي و٤ في الأمامي."
+    }
+  ]
 },
 {
   "id": "transverse-german",
@@ -638,7 +1006,7 @@ const OP_CARDS = [
     "Turn the fetus slightly to access and section the **head and neck**.",
     "Try extraction of the remaining fetus; if impossible, complete the embryotomy."
   ],
-  "tip": "**Knees → Hocks → Turn fetus → Head & neck → Remainder**.",
+  "tip": "الجنين بالعرض والأربع رجلين ظاهرين؛ افتكر الأمامي ثم الخلفي ثم الرأس.",
   "images": [
     {
       "src": "assets/station-041.webp",
@@ -649,7 +1017,21 @@ const OP_CARDS = [
       "caption": "Example of transverse section — S9 p.4"
     }
   ],
-  "source": "Section 9 • p.10"
+  "source": "Section 9 • p.10",
+  "memory": [
+    {
+      "cue": "الأربع رجلين",
+      "body": "قطع للاتنين الأماميين عند [[knees]] ثم الاتنين الخلفيين عند [[hocks]]."
+    },
+    {
+      "cue": "لفّ عشان الرأس",
+      "body": "تدوير بسيط للجنين للوصول للرأس والرقبة وقطعهما."
+    },
+    {
+      "cue": "الباقي",
+      "body": "محاولة إخراج الجزء الباقي، ولو مش ممكن يُستكمل التقطيع الكلي حسب الحالة."
+    }
+  ]
 },
 {
   "id": "fetotomy-care",
@@ -665,7 +1047,7 @@ const OP_CARDS = [
     "Evaluate the uterus and possible infection; institute appropriate veterinary treatment and supportive care.",
     "Monitor general condition, hemorrhage, discharge, hydration and recovery."
   ],
-  "tip": "**Injury → second fetus/remnants → placenta → hygiene → infection → follow-up**.",
+  "tip": "بعد ما الجنين يطلع، شغلك لسه ما خلصش: دوّر على إصابة، بقايا، مشيمة، عدوى، وراقب الأم.",
   "images": [
     {
       "src": "assets/station-076.webp",
@@ -680,6 +1062,32 @@ const OP_CARDS = [
   "notes": [
     "**Species distinction:** uterine wash in cattle is discussed after infected birth/embryotomy (not routine puerperium); the mare has higher uterine contractility and uterine lavage is discussed after obstetric interference. Clinical use is case-dependent.",
     "Antimicrobial treatment is mentioned in the course; drug, route and dose depend on veterinary assessment."
+  ],
+  "memory": [
+    {
+      "cue": "افحص الطريق",
+      "body": "افحص الطريق العظمي والطري: كسر أو جرح أو تمزق؟"
+    },
+    {
+      "cue": "دوّر على الباقي",
+      "body": "اتأكد إن مفيش جنين تاني أو أجزاء من الجنين المتقطع جوه الرحم."
+    },
+    {
+      "cue": "المشيمة",
+      "body": "شيلها لو منفصلة بسهولة؛ لو لسه متصلة سيبها تنزل طبيعي."
+    },
+    {
+      "cue": "نظافة وعلاج",
+      "body": "نظّف الجزء الخلفي لقناة الولادة بعد العنق، قيّم الرحم والعدوى والعلاج الداعم والمضاد حسب الحالة."
+    },
+    {
+      "cue": "البقرة مش زي الفرس",
+      "body": "السكشن بيذكر غسيل الرحم في البقر بعد ولادة ملوثة أو تقطيع، مش غسيل روتيني بعد الولادة. الفرس انقباض رحمها أعلى ويُدرس الغسيل بعد التدخل التوليدي؛ التطبيق حسب الحالة."
+    },
+    {
+      "cue": "راقب الأم",
+      "body": "تابع الحالة العامة والنزيف والإفرازات والترطيب والتعافي."
+    }
   ]
 },
 {
@@ -704,7 +1112,7 @@ const OP_CARDS = [
     "Clean the uterine incision with **saline**; close using **Cushing and Lembert** inverting sutures (course: chromic catgut No. 1 or 0).",
     "Close laparotomy incision routinely, layer by layer, and institute postoperative care: indicated antimicrobial cover, **fluid therapy**, analgesia and regular wound dressing."
   ],
-  "tip": "**Restrain → sedation → myometrial relaxation → preparation → anesthesia → flank → uterus → fetus → placenta → Cushing/Lembert → abdominal closure → postop**.",
+  "tip": "تخيّل العملية من أول ما تدخل على البقرة لحد ما تقفل الجرح: قرار، تجهيز، فتح بطن، تحديد الرحم، فتحه، إخراج، وقفل ثم متابعة.",
   "images": [
     {
       "src": "assets/station-096.webp",
@@ -723,6 +1131,44 @@ const OP_CARDS = [
   "notes": [
     "The course discusses uterine/abdominal antimicrobials and routine postoperative antibiotics; selection depends on clinical assessment and withdrawal requirements.",
     "**Poor prognosis:** prolonged dystocia, emphysematous or putrefied fetus, infected birth/sepsis, long-standing high-degree torsion, uterine rupture or pelvic fracture."
+  ],
+  "memory": [
+    {
+      "cue": "إمتى قيصرية؟",
+      "body": "جنين كبير على الحوض، طريق ضيق أو عنق درجة تانية/تالتة، وضع جنين مش قابل للتصحيح، التواء رحم مش قابل للفك، تشوهات أو تجمع سوائل أو تيبّس مفاصل، تمزق/نزيف شديد في حالات مختارة، أو هبوط مهبل متضرّر. ممكن تكون اختيارية مع حمل مطوّل أو خطر على الأم."
+    },
+    {
+      "cue": "اختار وجهّز",
+      "body": "افحص الأم والجنين، اعرف قرن الرحم الحامل وحالة الأم وقدرتها على الوقوف؛ مكان نظيف ومنوّر، كتّف البقرة. افتكر المهدئ [[xylazine]] بيزود توتر الرحم، و[[clenbuterol]] مثال لدواء يرخي عضلة الرحم في المنهج."
+    },
+    {
+      "cue": "حضّر مكان الفتح",
+      "body": "حلاقة وغسيل وتطهير الفلانك الشمال، تخدير موضعي [[local infiltration]]، وتخدير خلفي اختياري لو محتاج تقلل الحزق وحركة الذيل."
+    },
+    {
+      "cue": "افتح البطن",
+      "body": "جرح رأسي [[25–30 cm]]، بين آخر ضلع والحدبة الحرقفية [[tuber coxae]]، وتحت النتوءات المستعرضة للفقرات القطنية بحوالي [[10 cm]]. افتح الطبقات وسيطر على النزيف قبل فتح البريتون."
+    },
+    {
+      "cue": "دوّر على الرحم",
+      "body": "الرحم خلف وتحت الكرش. لو الكرش معطّلك، يتوجّه لقدام، والرحم يخرج بره الجرح لو أمكن."
+    },
+    {
+      "cue": "افتح الرحم",
+      "body": "على الانحناء الأكبر [[greater curvature]] فوق طرف الجنين، مع اتجاه ألياف العضلات الطولية، وبين الفلقات [[cotyledons]] عشان تتجنب النزيف. طول الجرح في السكشن حوالي [[20 cm]]."
+    },
+    {
+      "cue": "طلّع الجنين والمشيمة",
+      "body": "لو الجنين أمامي يطلع الجزء الخلفي الأول، ولو خلفي يطلع الجزء الأمامي الأول حسب السكشن. المشيمة لو بتتفصل بسهولة تتشال، ولو لأ تسيبها تنزل طبيعي."
+    },
+    {
+      "cue": "اقفل وراقب",
+      "body": "غسيل جرح الرحم بمحلول ملحي ثم غرزتين للداخل [[Cushing and Lembert]]، والخيط المذكور [[chromic catgut No. 1 or 0]]. اقفل البطن طبقة طبقة، ثم سوائل ومسكن ومضاد حسب الحالة وغيار منتظم."
+    },
+    {
+      "cue": "امتى فرص النجاح تقل؟",
+      "body": "تأخير علاج عسر الولادة، محاولات شد فاشلة، جنين منتفخ أو متعفن، ولادة ملوثة أو تسمم، التواء شديد قديم، تمزق رحم أو كسر حوض."
+    }
   ]
 },
 {
@@ -739,7 +1185,7 @@ const OP_CARDS = [
     "Ventro-lateral / midline disadvantages: heavier sedation/general anesthesia, greater postoperative wound soiling and herniation risk.",
     "Standing flank is preferred if the cow can remain standing; otherwise **sternal or lateral recumbency** may be chosen. Standing simplifies wound opening/closure because intra-abdominal pressure is lower."
   ],
-  "tip": "**Left: rumen حماية للأمعاء / صعوبة إخراج الرحم. Ventral: إخراج الرحم أسهل / wound risks أعلى.**",
+  "tip": "افتكر المفاضلة: الشمال يحمي الأمعاء لكن الكرش ممكن يعطّل الرحم؛ البطني يسهّل خروج الرحم لكن الجرح والتخدير أصعب.",
   "images": [
     {
       "src": "assets/station-095.webp",
@@ -750,7 +1196,25 @@ const OP_CARDS = [
       "caption": "Left flank landmarks — S10 p.6"
     }
   ],
-  "source": "Section 10 • pp.4–5"
+  "source": "Section 10 • pp.4–5",
+  "memory": [
+    {
+      "cue": "الفلانك الشمال",
+      "body": "الأشهر والبقرة واقفة، تخدير موضعي، الجرح سهل التوسيع وأقل تعرض للتلوث الخارجي والفتق. الكرش يحمي من خروج الأمعاء، لكنه يصعّب الوصول للرحم؛ احتمال تلوث بريتوني لو الجنين ميت ومنتفخ."
+    },
+    {
+      "cue": "الفلانك اليمين",
+      "body": "يسهّل الوصول لقرن الرحم اليمين، لكن احتمال خروج الأمعاء الدقيقة من الجرح أعلى."
+    },
+    {
+      "cue": "من تحت أو المنتصف",
+      "body": "[[Ventro-lateral / midline]] يسهّل إخراج الرحم حتى مع الجنين المنتفخ، فيقل تلوث البريتون لو الرحم خرج. عيبه مهدئ أقوى أو تخدير عام حسب الحالة، واحتمال تلوث الجرح والفتق أعلى."
+    },
+    {
+      "cue": "واقفة ولا نايمة؟",
+      "body": "الوقوف لو البقرة تقدر تستحمله أسهل في فتح وقفل الجرح لأن ضغط البطن أقل. لو احتمال تقع، يتختار وضع على الصدر أو الجنب."
+    }
+  ]
 },
 {
   "id": "csection-care",
@@ -766,7 +1230,7 @@ const OP_CARDS = [
     "Watch for **peritonitis, wound breakdown, seroma**, retained fetal membranes, metritis, infertility, mastitis and sudden death.",
     "**Seroma:** a pocket of sterile serous fluid between muscle layers or beneath the skin; differentiate from infection."
   ],
-  "tip": "**Cushing + Lembert → abdominal layers → antibiotics as indicated → fluids → dressing**. Complications: peritonitis, wound, seroma, placenta, metritis, infertility, mastitis.",
+  "tip": "قفل رحم، قفل بطن، علاج وغيار، وبعدها راقب مضاعفات الرحم والجرح والحالة العامة.",
   "images": [
     {
       "src": "assets/station-097.webp",
@@ -780,6 +1244,28 @@ const OP_CARDS = [
   "source": "Section 10 • pp.7–8",
   "notes": [
     "Course names E. coli infection in association with postoperative mastitis. Prognosis worsens with prolonged dystocia and repeated unsuccessful extraction attempts."
+  ],
+  "memory": [
+    {
+      "cue": "قفل الرحم",
+      "body": "المشيمة ما تتشدش غصب؛ تنظيف بمحلول ملحي ثم غرز للداخل [[Cushing and Lembert]] بخيط [[chromic catgut No. 1 or 0]] في المنهج."
+    },
+    {
+      "cue": "قفل البطن من جوه لبره",
+      "body": "بريتون، عضلة البطن المستعرضة، المائلة الداخلية، المائلة الخارجية، جلد حسب الحالة."
+    },
+    {
+      "cue": "العلاج والمتابعة",
+      "body": "مضاد حسب الحالة ومسكن وسوائل، وغيار منتظم للجرح؛ تابع الشهية والإفرازات والحالة العامة."
+    },
+    {
+      "cue": "افتكر المضاعفات حسب مكانها",
+      "body": "البطن: التهاب البريتون. الجرح: فتح الجرح أو تجمع مصل [[seroma]]. الرحم: احتباس المشيمة والتهاب الرحم ثم عقم. الحالة العامة: التهاب ضرع (يُذكر [[E. coli]]) أو موت مفاجئ."
+    },
+    {
+      "cue": "إيه الـ تجمع المصلي؟",
+      "body": "جيب فيه سائل مصلي معقّم بين العضلات أو تحت الجلد، يختلف عن الصديد. التأخير وكتر محاولات الشد الفاشلة يسوءوا التوقعات."
+    }
   ]
 },
 {
@@ -798,7 +1284,7 @@ const OP_CARDS = [
     "Administer the selected local anesthetic (lignocaine in the course) after confirmation by the veterinarian.",
     "Assess tail relaxation and decrease in straining; the course describes tail paralysis within about 2 minutes and full effect in 15–20 minutes."
   ],
-  "tip": "**Clip → move tail → locate space → confirm ligament/aspiration/no resistance → inject → tail paralysis**.",
+  "tip": "افتكر الذيل: جهّز مكانه، حرّكه لتحديد الفراغ، اتأكد من موقع الإبرة، ثم راقب ارتخاء الذيل.",
   "images": [
     {
       "src": "assets/station-031.webp",
@@ -809,6 +1295,32 @@ const OP_CARDS = [
   "notes": [
     "Sites (Exam!): cow/mare: **1st intercoccygeal**; buffalo: **sacrococcygeal**; she-donkey: **2nd intercoccygeal**.",
     "**Low/posterior**: tail, vulva, perineum, rectum, posterior vagina; usually standing. **High/anterior**: same + udder and hindlimbs; may cause recumbency. Neither interrupts uterine contractions."
+  ],
+  "memory": [
+    {
+      "cue": "ليه؟",
+      "body": "بيقلل الألم والحزق وحركة الذيل، ويسهّل الفحص وتصحيح الوضع وإرجاع الهبوط، وشق الفرج [[episiotomy]] وإصلاح التمزقات وفصل الارتفاق العاني [[pubic symphysiotomy]] حسب السكشن؛ ما يوقفش انقباضات الرحم."
+    },
+    {
+      "cue": "المكان حسب الحيوان",
+      "body": "البقرة والفرس: أول فراغ بين فقرات الذيل [[1st intercoccygeal]]. الجاموسة: بين العجز والذيل [[sacrococcygeal]]. الأتان: تاني فراغ [[2nd intercoccygeal]]."
+    },
+    {
+      "cue": "جهّز",
+      "body": "ثبّت الحيوان وحضّر الإبرة والسرنجة والمخدر والمطهّر. احلق وطهّر من العجز لتالت فقرة ذيلية، وحرّك الذيل لفوق وتحت عشان تحدد الفراغ."
+    },
+    {
+      "cue": "اتأكد من المكان",
+      "body": "الإبرة عمودية على جلد الناحية الظهرية في الفراغ المختار حسب السكشن؛ علامة عبور رباط [[ligamentum flavum]]، مفيش مقاومة ملحوظة، والسحب [[aspiration]] من غير دم ولا سائل نخاعي."
+    },
+    {
+      "cue": "تأثير التخدير",
+      "body": "المخدر المذكور [[lignocaine]]. ظهور ارتخاء الذيل وانخفاض الحزق؛ السكشن بيذكر شلل الذيل بعد حوالي دقيقتين، والمفعول الكامل خلال ١٥–٢٠ دقيقة."
+    },
+    {
+      "cue": "النوعين",
+      "body": "الخلفي [[low epidural]]: الذيل والفرج والعجان والمستقيم والمهبل الخلفي؛ غالبًا الأم واقفة. الأمامي [[high epidural]]: نفس المناطق زائد الضرع والرجلين الخلفيتين، فممكن تنام."
+    }
   ]
 },
 {
@@ -826,7 +1338,7 @@ const OP_CARDS = [
     "Retain with suitable vulvar sutures or external retainer, ensuring urine drainage.",
     "Monitor tissue and remove retention before parturition."
   ],
-  "tip": "**Epidural → bladder → wash → astringent/lubricate → fist reduction → retention**. البول لازم يطلع.",
+  "tip": "المهبل طلع بره؛ قبل ما ترجّعه لازم تقلل الضغط والتورم، وبعدين تثبّته من غير ما تمنع البول.",
   "images": [
     {
       "src": "assets/station-037.webp",
@@ -837,7 +1349,25 @@ const OP_CARDS = [
       "caption": "Vulvar retention after replacement — Lecture 6 p.14"
     }
   ],
-  "source": "Lecture 6 • pp.13–16"
+  "source": "Lecture 6 • pp.13–16",
+  "memory": [
+    {
+      "cue": "قلّل الحزق والضغط",
+      "body": "افحص النسيج، تخدير خلفي، وفرّغ ضغط المثانة بالقسطرة أو برفع الجزء الهابط حسب الحالة."
+    },
+    {
+      "cue": "نضّف وحضّر",
+      "body": "غسيل بمية دافية وصابون ثم مطهّر خفيف. قلّل التورم وحافظ على النسيج مع التزييت؛ السكشن بيذكر القابض [[astringent]] ومستحلب المضاد حسب الحالة."
+    },
+    {
+      "cue": "رجّع بإيدك",
+      "body": "الضغط براحة الإيد أو القبضة، مش أطراف الصوابع عشان ما تخرمش الغشاء المخاطي."
+    },
+    {
+      "cue": "ثبّت وراقب",
+      "body": "غرزة أو جهاز تثبيت للفرج؛ تأكد إن البول بيعدّي، تابع النسيج وفك التثبيت قبل الولادة."
+    }
+  ]
 },
 {
   "id": "buhner",
@@ -852,7 +1382,7 @@ const OP_CARDS = [
     "Bring tape ends together and secure a retention opening that allows **free urination** without excessive pressure.",
     "Monitor the tissue and remove or release suture before calving."
   ],
-  "tip": "**Bühner needle + nylon tape → subcutaneous, not vaginal wall → leave urine opening → remove before birth**.",
+  "tip": "تخيّل حزام تحت الجلد بيلمّ الفرج من حواليه، لكن مايقفلش مجرى البول.",
   "images": [
     {
       "src": "assets/ops-lec-6-15-2.webp",
@@ -863,7 +1393,21 @@ const OP_CARDS = [
       "caption": "Flessa needle for vulvar suturing — S8 p.7"
     }
   ],
-  "source": "Lecture 6 • p.15 (illustrated diagram); Section 8 • p.7"
+  "source": "Lecture 6 • p.15 (illustrated diagram); Section 8 • p.7",
+  "memory": [
+    {
+      "cue": "بعد الإرجاع",
+      "body": "رجّع الهبوط، نظّف مكان الغرزة وطهّره."
+    },
+    {
+      "cue": "الحزام تحت الجلد",
+      "body": "إبرة [[Bühner]] وشريط نايلون [[nylon tape]]، يعدّي تحت الجلد حوالين الفرج من فتحات صغيرة فوق وتحت حسب الرسم، مش جوه جدار المهبل."
+    },
+    {
+      "cue": "اربط وسيب فتحة",
+      "body": "يتثبت الشريط من غير ضغط زائد، وتفضل فتحة للبول. راقب النسيج وفك الغرزة قبل الولادة."
+    }
+  ]
 },
 {
   "id": "retainers",
@@ -879,7 +1423,7 @@ const OP_CARDS = [
     "Truss allows checking and adjustment in cattle kept in stanchions or box stalls.",
     "Vulvar sutures not passing through vaginal wall: **shoe-tape-like, Bühner and Mintscheff**; prolapse retainer also described for ewes."
   ],
-  "tip": "**Nails 3; gauze 2; truss = padded external piece + neck/chest ropes**. كلهم يسمحوا بالبول.",
+  "tip": "احفظها بأرقام وأشكال: مسامير تلاتة، شاش اتنين، وحزام مبطّن من بره.",
   "images": [
     {
       "src": "assets/ops-lec-6-14-1.webp",
@@ -898,7 +1442,25 @@ const OP_CARDS = [
       "caption": "Ewe prolapse retainer — Lecture 6 p.15"
     }
   ],
-  "source": "Lecture 6 • pp.14–15"
+  "source": "Lecture 6 • pp.14–15",
+  "memory": [
+    {
+      "cue": "مسامير وكرات خشب",
+      "body": "٣ غرز: فوق، في النص، وقرب تحت؛ تسيب فتحة تحت عشان البول."
+    },
+    {
+      "cue": "شاش",
+      "body": "شريط معقّم وإبرة [[seton needle]]، غرزتين فوق وتحت مع فتحة بول. عيبه عدوى وتحلل الشاش خلال أسبوع أو اتنين وصديد وندبات."
+    },
+    {
+      "cue": "الحزام الخارجي",
+      "body": "[[Vulvar truss]] جلد أو معدن مبطّن بفوطة على الفرج؛ حبال ناحية الرقبة والصدر. التبطين يحمي عند القوس الإسكي، والجهاز سهل يتفحص ويتعدل في البقر المربوط."
+    },
+    {
+      "cue": "الغرز التانية",
+      "body": "غرز ما بتعديش في جدار المهبل: [[shoe-tape-like]]، و[[Bühner]]، و[[Mintscheff]]. وفي النعاج جهاز تثبيت للهبوط."
+    }
+  ]
 },
 {
   "id": "direct-torsion",
@@ -915,7 +1477,7 @@ const OP_CARDS = [
     "Apply gradual rotational movements at intervals to the accessible limbs; guide them upward and toward the side **opposite to the torsion**, with control to avoid injury.",
     "Re-examine to confirm correction and assess cervical dilation and fetal status."
   ],
-  "tip": "**Direct = rotate uterus OPPOSITE**. لازم Cervical + open birth canal + accessible fetus.",
+  "tip": "المباشر: بتلف الرحم نفسه عكس الالتواء؛ لازم تكون قادر توصل للجنين من المهبل.",
   "images": [
     {
       "src": "assets/ops-lec-6-22-2.webp",
@@ -930,7 +1492,25 @@ const OP_CARDS = [
       "caption": "Left / counterclockwise torsion — Lecture 6 p.20"
     }
   ],
-  "source": "Lecture 6 • p.22"
+  "source": "Lecture 6 • p.22",
+  "memory": [
+    {
+      "cue": "ينفع إمتى؟",
+      "body": "التواء في مستوى العنق [[cervical torsion]]، الطريق مفتوح والدرجة مناسبة، والسكشن بيذكر أقل من [[180–240°]]. مش الالتواء اللي قدام العنق. حدد الاتجاه والدرجة الأول."
+    },
+    {
+      "cue": "حضّر البقرة",
+      "body": "تخدير خلفي والأم واقفة، ارفع الخلف بصورة مناسبة. السكشن بيذكر فتح الأكياس لو لازمة للوصول بعد تقييم الحالة."
+    },
+    {
+      "cue": "امسك الطرف",
+      "body": "الوصول للرجل عند المشط الأمامي أو الخلفي [[metacarpal / metatarsal]]، تثني الركبة أو العرقوب وترجّع الجنين عشان مساحة."
+    },
+    {
+      "cue": "لف عكس",
+      "body": "حركة دورانية تدريجية ورفع للطرف ناحية عكس اتجاه الالتواء؛ التصحيح من ناحية الرحم والفتحة الداخلية للعنق. وبعدها افحص التصحيح واتساع العنق والجنين."
+    }
+  ]
 },
 {
   "id": "indirect-torsion",
@@ -948,7 +1528,7 @@ const OP_CARDS = [
     "After a half-turn (**180°**), return the dam slowly to the starting position or reposition over the flexed legs as described in the course; reassess vaginally.",
     "If not corrected, reassess before any further rolling; if irreducible, evaluate caesarean section."
   ],
-  "tip": "**Indirect = SAME direction**. Cow moves, uterus relatively fixed. افحص بعد كل محاولة.",
+  "tip": "غير المباشر: بدل ما تلف الرحم، ثبّت الرحم نسبيًا ولف جسم البقرة في نفس اتجاه الالتواء.",
   "images": [
     {
       "src": "assets/ops-lec-6-20-1.webp",
@@ -962,6 +1542,32 @@ const OP_CARDS = [
   "source": "Lecture 6 • pp.23–24",
   "notes": [
     "Indications for C-section in torsion: **irreducible torsion**, persistent insufficient cervical dilation after reduction, or **pre-cervical torsion**."
+  ],
+  "memory": [
+    {
+      "cue": "اعرف الاتجاه وحضّر",
+      "body": "حدد الاتجاه والدرجة؛ تخدير خلفي وغسيل الأعضاء الخارجية. الأم تنام على نفس جنب الالتواء."
+    },
+    {
+      "cue": "ثبّت الجسم والرحم",
+      "body": "اربط الرجلين الأماميين والخلفيين بحبال مع المساعدين (أو الأربع مع بعض) عشان تقلل حركة الرحم."
+    },
+    {
+      "cue": "حسب الدرجة",
+      "body": "فوق [[180°]] والعنق مقفول: تتلمس الثنية الحلزونية [[spiral fold]]. أقل من [[180°]] والجنين متاح: الإمساك بالجنين يساعد على تثبيت الرحم حسب المحاضرة."
+    },
+    {
+      "cue": "لف نفس الاتجاه",
+      "body": "لف جسم الأم في نفس اتجاه الالتواء مع ثبات نسبي للرحم. التصحيح من ناحية المهبل والفتحة الخارجية للعنق."
+    },
+    {
+      "cue": "نص لفة ثم فحص",
+      "body": "بعد [[180°]] تتراجع لوضع البداية ببطء أو تتعدل فوق الرجلين المثنيتين، وتفحص مرة تانية. لو مش بيتفك، إعادة تقييم أو قيصرية."
+    },
+    {
+      "cue": "امتى قيصرية؟",
+      "body": "لو الالتواء مش قابل للفك، أو العنق لسه مش متسع بعد الفك، أو الالتواء قدام العنق [[pre-cervical torsion]]."
+    }
   ]
 },
 {
@@ -976,7 +1582,7 @@ const OP_CARDS = [
     "An assistant stabilizes the gravid uterus through the plank while other assistants turn the dam slowly by the leg ropes, in the **same direction as torsion**.",
     "Check the correction/direction by vaginal palpation and reassess the cervix."
   ],
-  "tip": "**Plank fixes uterus; cow rolls slowly SAME direction**. ميزاته: slow rolling، less assistance، easy vaginal checking.",
+  "tip": "نفس فكرة لف البقرة، لكن بدل الاعتماد على الإيد لتثبيت الرحم، اللوح الخشبي هو اللي بيثبّته.",
   "images": [
     {
       "src": "assets/ops-lec-6-24-1.webp",
@@ -986,6 +1592,24 @@ const OP_CARDS = [
   "source": "Lecture 6 • p.24",
   "notes": [
     "**Advantages:** uterus remains fixed while the dam turns slowly; less assistance needed; easier veterinary vaginal palpation to verify correct direction."
+  ],
+  "memory": [
+    {
+      "cue": "مكان اللوح",
+      "body": "حدد اتجاه الالتواء، الأم على نفس الجنب. لوح خشب عريض فوق الفلانك وطرفه التاني على الأرض؛ أبعاده في المنهج [[2–3 m]] طول و[[30–40 cm]] عرض."
+    },
+    {
+      "cue": "ثبّت ولف",
+      "body": "المساعد يثبّت الرحم عن طريق اللوح، والباقيين يلفوا جسم الأم ببطء من حبال الرجلين في نفس اتجاه الالتواء."
+    },
+    {
+      "cue": "افحص",
+      "body": "بالفحص المهبلي تتأكد من اتجاه اللف وفك الالتواء وتراجع اتساع العنق."
+    },
+    {
+      "cue": "ليه اللوح؟",
+      "body": "يثبت الرحم أثناء اللف البطيء، يحتاج مساعدين أقل، وبيسهّل الفحص أثناء التصحيح."
+    }
   ]
 }
 ];

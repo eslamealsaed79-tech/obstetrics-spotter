@@ -42,3 +42,20 @@
 .ops-exam-notes ul{padding-left:20px;margin:6px 0 0}
 .ops-exam-notes li:last-child{border:0}
 .ops-memory .ops-keyword{background:#fce9bf;color:#9d3514}
+
+/* Arabic memory stories: fixed RTL structure, isolated LTR technical terms. */
+.ops-memory{direction:rtl;text-align:right;color:#62431c;background:#fff9eb;border:1px solid #f0dfbd;padding:16px;margin-top:18px;line-height:1.85}
+.ops-memory-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ops-memory-head b{font-size:16px;color:#754717}
+.ops-memory-head small{display:block;font-size:12px;color:#84683f;line-height:1.6;margin-top:2px}
+.ops-memory-icon{display:grid;place-items:center;width:35px;height:35px;flex:0 0 35px;border-radius:10px;background:#f3e2bf;color:#8b591b;font-size:19px}
+.ops-memory .ops-memory-lead{margin:0 0 12px;padding:11px 13px;background:#f9edcf;border-radius:9px;border-inline-start:3px solid #bb8038;color:#754717;font-size:15px;font-weight:bold;line-height:1.85}
+.ops-memory-sequence{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.ops-memory-sequence li{display:grid;grid-template-columns:25px minmax(0,1fr);gap:10px;align-items:start;padding:12px 0;border-top:1px solid #eadfc9}
+.ops-memory-sequence li:first-child{border-top:0;padding-top:2px}
+.ops-memory-number{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#f0dfbc;color:#80531f;font-size:12px;font-weight:bold;line-height:1}
+.ops-memory-sequence h3{margin:0 0 3px;color:#794416;font-size:14px;font-weight:800;line-height:1.6}
+.ops-memory-sequence p{margin:0!important;line-height:1.9;font-size:14px;color:#4c4233;overflow-wrap:break-word}
+.ops-memory-term{direction:ltr;unicode-bidi:isolate;display:inline;font-family:Arial,Tahoma,sans-serif;color:#9d3514;background:#fff0d5;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:3px;padding:0 .12em}
+.ops-memory-emphasis{color:#794416;font-weight:800}
+@media(max-width:560px){.ops-memory{padding:11px}.ops-memory-sequence li{gap:7px;grid-template-columns:23px minmax(0,1fr)}.ops-memory-number{width:23px;height:23px}.ops-memory-sequence p{font-size:14px}.ops-memory .ops-memory-lead{font-size:14px}}
